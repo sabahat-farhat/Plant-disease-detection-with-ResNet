@@ -2,19 +2,43 @@
 venv/
 __pycache__/
 *.py[cod]
+*.pyo
 .env
+.env.*
+!.env.example
 
-# Trained model files (too large for git)
+# Trained model weights (large binaries — commit classes.json but not weights)
 backend/trained_model/*.pt
+backend/trained_model/*.pth
 backend/trained_model/confusion_matrix.png
 
-# MLflow runs
+# MLflow — local tracking server DB and artifact store
 mlruns/
+mlartifacts/
+mlflow.db
+
+# HuggingFace dataset cache (downloaded automatically)
+.cache/
+~/.cache/huggingface/
+
+# Pytest / coverage
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
 
 # Node
 frontend/node_modules/
 frontend/dist/
+frontend/.vite/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # OS
 .DS_Store
 Thumbs.db
+desktop.ini

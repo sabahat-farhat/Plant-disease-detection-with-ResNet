@@ -1,7 +1,8 @@
 # Hyperparameters and paths — single source of truth for training
 
 MODEL_NAME = "resnet18"
-DATASET_NAME = "Francesco/PlantVillage-Dataset"
+DATASET_NAME = "mohanty/PlantVillage"
+DATASET_CONFIG = "color"          # image variant: color | grayscale | segmented
 NUM_CLASSES = 38
 IMAGE_SIZE = 224
 BATCH_SIZE = 32

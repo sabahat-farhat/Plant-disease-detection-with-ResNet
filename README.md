@@ -1,4 +1,4 @@
-# Plant Disease Detection — CV Portfolio Project
+# Plant Disease Detection
 
 Computer vision web app: upload a plant leaf photo, get an AI diagnosis across **38 disease classes** using ResNet-18 transfer learning.
 

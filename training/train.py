@@ -97,7 +97,8 @@ def main():
     val_loader   = DataLoader(val_ds,   batch_size=BATCH_SIZE, shuffle=False, num_workers=0)
 
     # ── Model ────────────────────────────────────────────────────────────────
-    model = build_model(NUM_CLASSES).to(device)
+    num_classes = len(idx2label)      # derived from actual data, not hardcoded
+    model = build_model(num_classes).to(device)
     trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
     total     = sum(p.numel() for p in model.parameters())
     print(f"Trainable params: {trainable:,} / {total:,}  ({100*trainable/total:.1f}%)")
