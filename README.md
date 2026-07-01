@@ -15,7 +15,6 @@ Computer vision web app: upload a plant leaf photo, get an AI diagnosis across *
 
 ```bash
 # 1. Setup (Python 3.11 required)
-cd 04-cv-plant-disease
 py -3.11 -m venv venv
 venv\Scripts\activate
 pip install -r backend/requirements.txt
